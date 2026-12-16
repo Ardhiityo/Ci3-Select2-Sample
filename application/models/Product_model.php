@@ -124,7 +124,7 @@ class Product_model extends CI_Model
     {
         $this->db->select('id, nama_category');
         $this->db->from('categories');
-        log_message('error', $search);
+     
         if ($search !== '') {
             $this->db->like('nama_category', $search);
         }
